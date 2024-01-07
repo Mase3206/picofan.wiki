@@ -1,1 +1,0 @@
-2023 &copy; Noah S. Roberts
